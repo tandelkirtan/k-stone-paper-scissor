@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stone-Paper-Scissor</title>
+    <link rel="stylesheet" href="sps.css">
+</head>
+<body>
+    <div id="pop" class="entername">
+        <form id="form">
+            <h1 class="welcome-text">Welcome</h1>
+            <input required id="name" name="name" type="text" placeholder="Enter Your Name">
+            <input id="submit" type="submit">
+        </form>
+    </div>
+    <button id="endGameBtn" class="end-game-btn">End Game</button>
+    <h1>STONE - PAPER - SCISSOR</h1>
+    <div class="choice-container">
+        <div id="stone" class="choice">
+            <img src="stone.jpg">
+        </div>
+        <div id="paper" class="choice">
+            <img src="pper.jpg">
+        </div>
+        <div id="scissor" class="choice">
+            <img src="scissor.jpg">
+        </div>
+    </div>
+    <div class="scores">
+        <div class="user">
+            <h2 id="uswin">0</h2>
+            <p id="username"></p>
+        </div>
+        <div class="comp">
+            <h2 id="cowin">0</h2>
+            <p>Kirtan</p>
+        </div>
+    </div>
+    <div class="message">
+        <p id="msg" >Play Your Move !!!</p>
+    </div>
+
+    <div class="footer">
+        <p>Powered by <a href="https://kirtandel.vercel.app/" target="_blank">kirtandel</a></p>
+    </div>
+
+    <script src="sps.js"></script>
+</body>
+</html>
